@@ -58,5 +58,8 @@ DB_PASSWORD=
 php artisan migrate
 php artisan db:seed
 
+Email    : admin@example.com
+Password : Admin@123
+
 ## Start server:
 php artisan serve
