@@ -47,7 +47,7 @@ cd laravel
 composer install
 npm install
 cp .env.example .env
-php artisan key:generate
+
 
 ## Update .env
 DB_DATABASE=runcloud_laravel
@@ -57,3 +57,6 @@ DB_PASSWORD=
 ## Run migrations & seed admin user:
 php artisan migrate
 php artisan db:seed
+
+## Start server:
+php artisan serve
